@@ -1,0 +1,20 @@
+[CQ] cubic-quintic certificate: gamma=0.881545409, head N=251
+[CQ] ||D^3 H|| <= [14.4424366466 +/- 3.98e-11]   (from d3h_certificate.json, M=1024 panels, prec=256)
+[CQ] loaded A-grid: 31752 entries (eta=0.136419125, s3=0.34101124, s5=0.05276111)
+[CQ] assembled head b_m (m <= 251)  [1s]
+
+[CQ] b_1                >= [0.881573822049600 +/- 4.52e-16]
+[CQ] head sum (3..251)  <= [1.132885993e-5 +/- 2.32e-15]
+[CQ] tail (Lemma, m>251) <= [4.530248478e-6 +/- 6.72e-17]
+[CQ] Delta_H            <= [1.585910841e-5 +/- 4.25e-15]
+[CQ] gamma + Delta_H     = [0.881561268108406 +/- 2.44e-16]
+[CQ] margin b1-(g+DH)    = [1.2553941e-5 +/- 1.94e-13]   > 0: True
+[CQ] M(gamma)           <= [0.9999857596 +/- 2.58e-11]   < 1: True
+[CQ] gamma > rho_*       : True   (rho_* = [0.881373587020 +/- 4.57e-13])
+[CQ] (report) max 9-digit gamma certifiable = 0.881557961 -> K_G <= 1.7818412360
+
+[CQ] K_G <= pi/(2 gamma) <= [1.7818666069360661 +/- 8.79e-18]
+[CQ] Krivine             = [1.7822139781913691 +/- 1.18e-17]
+[CQ] improvement        >= [0.00034737126 +/- 4.70e-12]
+[CQ] CUBIC-QUINTIC CERTIFIED: K_G <= [1.7818666069360661 +/- 8.79e-18]
+[CQ] wrote certificate.json  [2s]

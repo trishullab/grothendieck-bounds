@@ -1,0 +1,12 @@
+BAND (FQ_1) envelope certificate: c in [3.500000,4.083000] TLIMIT=3000 nbands=10 npan=480 prec=256 tail=3.64e-13
+  band [3.50000,3.55434] OK worst-in-band=3.454e-04 boxes=788 cum=1s
+  band [3.55434,3.60953] OK worst-in-band=6.127e-04 boxes=788 cum=2s
+  band [3.60953,3.66557] OK worst-in-band=4.617e-05 boxes=772 cum=3s
+  band [3.66557,3.72248] OK worst-in-band=2.830e-05 boxes=764 cum=4s
+  band [3.72248,3.78028] OK worst-in-band=2.982e-05 boxes=764 cum=5s
+  band [3.78028,3.83897] OK worst-in-band=9.976e-05 boxes=764 cum=6s
+  band [3.83897,3.89858] OK worst-in-band=3.373e-05 boxes=748 cum=7s
+  band [3.89858,3.95911] OK worst-in-band=4.735e-05 boxes=732 cum=7s
+  band [3.95911,4.02058] OK worst-in-band=7.646e-05 boxes=732 cum=8s
+  band [4.02058,4.08300] OK worst-in-band=1.711e-04 boxes=732 cum=9s
+RESULT: boxes=7584 worst-margin=2.830e-05 certified c in [3.500000, 4.083000] 9s

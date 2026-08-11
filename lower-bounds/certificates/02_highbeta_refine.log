@@ -1,0 +1,8 @@
+FINE re-scan of the high-beta support bound (prec=400)
+  beta_*(c_M) = [0.353346937306 +/- 1.05e-13]
+  new r_M' (finest certified, h=2e-06) = 1.08159600
+  new beta_0 = beta(r_M')              = [0.353345035094 +/- 4.35e-13]
+  g at r_M' (thin ball) = [0.00036501 +/- 5.21e-9]
+  gap = beta_*(c_M) - beta_0           = [1.9022115e-6 +/- 3.87e-14]
+  RIGOROUS  beta_0 <= beta_*(c_M): True   margin lower bound = 1.902e-06
+  => high-beta certified for beta>=beta_0 with beta_0 < beta_*(c_M): splice CLOSED: True

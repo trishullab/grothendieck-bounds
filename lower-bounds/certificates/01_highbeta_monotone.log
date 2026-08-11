@@ -1,0 +1,7 @@
+high-beta monotonicity certificate (Arb prec=300):
+  g(r0)  = [0.000365 +/- 2.07e-7]   >0: True
+  B(r0)  = [0.824613 +/- 3.68e-7]   >0: True
+  4 e^{-3/2} = [0.89252064 +/- 5.94e-10]   <1: True
+  g(inf)=2N^2-1 = [0.27323954 +/- 4.74e-9]   >0: True
+  B'(r)>0 certified on [1,8): True  (worst lower bd [0.1 +/- 0.0169])
+  => g increasing on [r0,inf), g>=g(r0)>0 there. (FQ_1) high-beta tail CERTIFIED.

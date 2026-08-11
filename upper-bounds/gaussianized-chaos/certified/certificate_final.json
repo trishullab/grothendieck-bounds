@@ -1,0 +1,18 @@
+{
+  "scheme": "gaussianized_3_5_reservoir",
+  "method": "2D reduction + Wiener contraction + scalar-Sobolev B_3 tail + composite-GL D8 remainder",
+  "M_panels": 256,
+  "prec_GL": 110,
+  "prec_wiener": 256,
+  "S_bar_Mink_upper": "[2002.0220538098874506 +/- 1.30e-17]",
+  "B3_upper": "[57.386359693687985209 +/- 1.95e-20]",
+  "D8_remainder_max_per_term": "[7.65669410144e-12 +/- 2.40e-24]",
+  "b1_lower": "[0.881573822049599548581887664222 +/- 4.09e-31]",
+  "eta0_upper": "[2.93295945007319732070914061690e-5 +/- 1.22e-35]",
+  "eta1_upper": "[0.00601370453491601223891183417478 +/- 2.18e-33]",
+  "gamma": "[0.88154449200000000000 +/- 3e-25]",
+  "passes": true,
+  "KG_upper": "[1.78186846046892051732236526939 +/- 3.52e-30]",
+  "KG_krivine": "[1.78221397819136911177441345297 +/- 2.55e-30]",
+  "improvement_lower": "[0.000345517722448594452048183586065 +/- 5.42e-35]"
+}
